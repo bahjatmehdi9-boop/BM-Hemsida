@@ -1,0 +1,121 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+header {
+    background-color: #071b49;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.start {
+    background-color: #a50044;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.start h2 {
+    font-size: 40px;
+}
+
+.start p {
+    font-size: 22px;
+}
+
+.knapp {
+    background-color: #edc951;
+    color: #071b49;
+    padding: 12px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.knapp:hover {
+    background-color: white;
+}
+
+section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #071b49;
+    font-size: 30px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#historia img {
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#spelare {
+    background-color: #e3e7ef;
+}
+
+.spelare-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.spelare {
+    background-color: white;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.spelare img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.spelare h3 {
+    color: #a50044;
+}
+
+footer {
+    background-color: #071b49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
